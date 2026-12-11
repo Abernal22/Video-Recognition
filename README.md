@@ -64,7 +64,7 @@ The MMGen paper trains action classifiers on synthetic data with generated novel
 
 The domain generator transforms source modalities (top row) into novel synthetic domains (bottom row), creating a more diverse training set:
 
-![Source and Novel Modalities](assets/mmgen_modalities.png)
+![Source and Novel Modalities](assets/overview.webp)
 
 *H: Heatmaps, L: Limbs, OF: Optical Flow. The model trains on all 8 modalities (4 source + 4 novel) but evaluates on real data.*
 
