@@ -329,9 +329,6 @@ The paper evaluates 6 strategies. This repository implements:
 | Borda Count | `utils/late_fusion_borda_count.py` | ✓ Implemented |
 | Sum | `utils/late_fusion_sum_square_multimodal.py` | ✓ Implemented |
 | Squared Sum | `utils/late_fusion_sum_square_multimodal.py` | ✓ Implemented |
-| Product | — | Not implemented |
-| Maximum | — | Not implemented |
-| Median | — | Not implemented |
 
 ### ModSelect: Unsupervised Modality Selection
 
