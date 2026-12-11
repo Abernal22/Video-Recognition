@@ -480,35 +480,6 @@ tensorboard --logdir experiments/<exp-folder>/logs
 tensorboard --logdir L2A-OT/runs/<exp_tag>
 ```
 
----
-
-## Project Structure
-
-```
-├── main.py                 # Entry point for action classifier (AC) training
-├── lib/                    # Model architectures (S3D, I3D, YOLO MLP)
-├── datasets/               # Data loaders
-├── training/               # Training loops
-├── testing/                # Evaluation scripts
-├── utils/                  # Preprocessing and fusion utilities
-│   ├── late_fusion_*.py    # Late fusion strategies (Borda, Sum, etc.)
-│   ├── generate_*.py       # Data preprocessing scripts
-│   └── modselect_analysis/ # ModSelect analysis scripts
-│       ├── mean_embedding.py   # Mean embedding computation
-│       ├── mmd_table.py        # MMD matrix computation
-│       ├── energy_dist.py      # Energy distance computation
-│       ├── tsne.py             # t-SNE visualization
-│       └── line_plot_*.py      # Discrepancy vs performance plots
-└── L2A-OT/                 # Domain generation training (MMGen)
-    ├── main_SIMS_S3D.py    # Main training script (DC, DG, AC)
-    ├── model.py            # Domain generator (DG) architecture (StarGAN-style)
-    ├── resnet.py           # Domain classifier (DC) - ResNet18
-    ├── lib/                # S3D backbone for AC and AC_f
-    └── utils/              # Sinkhorn loss, augmentation
-```
-
----
-
 ## References
 
 - MMGen is based on [L2A-OT: Learning to Generate Novel Domains for Domain Generalization (ECCV 2020)](https://arxiv.org/abs/2007.03304)
